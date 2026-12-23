@@ -7,7 +7,7 @@ used across the pipeline.
 
 import os
 
-# --- Project paths -----------------------------------------------------
+# Project paths
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 DATA_DIR = os.path.join(BASE_DIR, "data")
@@ -19,7 +19,7 @@ MODELS_DIR = os.path.join(BASE_DIR, "models")
 REPORTS_DIR = os.path.join(BASE_DIR, "reports")
 FIGURES_DIR = os.path.join(REPORTS_DIR, "figures")
 
-# --- Data settings -------------------------------------------------------
+# Data settings
 TARGET_COLUMN = "item_outlet_sales"
 CATEGORICAL_COLUMNS = [
     "item_identifier",
@@ -31,7 +31,7 @@ CATEGORICAL_COLUMNS = [
     "outlet_type",
 ]
 
-# --- Model settings ------------------------------------------------------
+# Model settings
 RANDOM_STATE = 42
 TEST_SIZE = 0.2
 
